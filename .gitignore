@@ -53,6 +53,8 @@ crashlytics-build.properties
 # ── 混淆器（OPS）输出日志：纯运行日志，最大单个 53MB ──
 /[Aa]ssets/OPS/Obfuscator/Log/
 /[Aa]ssets/OPS/Obfuscator/Logs/
+/[Aa]ssets/OPS/Obfuscator/Log.meta
+/[Aa]ssets/OPS/Obfuscator/Logs.meta
 
 # ── EDM4U / Firebase 下载的包缓存（可由 Package Manager 重新解析下载） ──
 /[Aa]ssets/Base/3Party/Third/*.tgz
