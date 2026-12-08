@@ -1,0 +1,68 @@
+# ─────────────────────────────────────────────
+# Unity 2022 标准忽略规则 ——《蠕虫堆堆乐·指尖消除大挑战》
+# ─────────────────────────────────────────────
+
+# ── Unity 自动生成的目录 ──
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset meta data 只在开启 Version Control 模式时忽略（默认保留 .meta）
+!/[Aa]ssets/**/*.meta
+
+# ── Unity 自动生成的工程文件 ──
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.vscode/
+.idea/
+
+# ── Unity 崩溃报告 ──
+sysinfo.txt
+crashlytics-build.properties
+/[Aa]ssets/[Aa]ssetStoreTools*
+/[Aa]ssets/StreamingAssets/aa*
+
+# ── 构建产物与打包输出 ──
+/[Ww]eb[Gg][Ll]/
+/tt-minigame/
+/tt-minigame-*/
+/BuildSizeReport.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ── 混淆器（OPS）输出日志：纯运行日志，最大单个 53MB ──
+/[Aa]ssets/OPS/Obfuscator/Log/
+/[Aa]ssets/OPS/Obfuscator/Logs/
+
+# ── EDM4U / Firebase 下载的包缓存（可由 Package Manager 重新解析下载） ──
+/[Aa]ssets/Base/3Party/Third/*.tgz
+
+# ── 本地临时/备份/工具缓存目录 ──
+*~/
+_Backup*/
+.workbuddy/
+.DS_Store
+Thumbs.db
+*.tmp
+*_tmp.*
+*.orig
